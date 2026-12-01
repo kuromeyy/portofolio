@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <title>Kellen Valerie | Informatics Student, Data & AI</title>
+  <meta name="description" content="Kellen Valerie, Informatics student at Universitas Multimedia Nusantara. Projects in data processing, machine learning, agentic AI and Android development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="brand">kellen<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="cv.pdf" class="btn btn-small cv-link" download>Download CV</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="status"><span class="dot"></span>Open to opportunities</span>
+        <h1>Kellen Valerie</h1>
+        <p class="role">Informatics Student · Data &amp; AI</p>
+        <p class="lead">
+          I enjoy turning messy data into something useful. Through my thesis, research and coursework I have worked
+          on data cleaning, machine learning models, an AI agent for patient monitoring and an Android app,
+          and I am open to opportunities where I can contribute and keep growing.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn">View projects</a>
+          <a href="cv.pdf" class="btn btn-ghost cv-link" download>Download CV</a>
+        </div>
+        <ul class="socials">
+          <li><a href="mailto:kellenvaleriee@gmail.com" class="copy-email" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm8 7.2L4.8 7v.1L12 12.7l7.2-5.6V7L12 12.2Z"/></svg>
+            kellenvaleriee@gmail.com</a></li>
+          <li><a href="https://github.com/kuromeyy" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            kuromeyy</a></li>
+          <li><a href="https://www.linkedin.com/in/kellen-valerie" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.3 18.3V10H5.7v8.3h2.6ZM7 8.9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm11.3 9.4v-4.6c0-2.4-.5-4.2-3.3-4.2-1.3 0-2.2.7-2.6 1.4V10h-2.5v8.3h2.6v-4.1c0-1.1.2-2.1 1.5-2.1s1.4 1.2 1.4 2.2v4h2.9Z"/></svg>
+            kellen-valerie</a></li>
+        </ul>
+      </div>
+
+      <aside class="hero-card">
+        <dl>
+          <div><dt>Education</dt><dd>Informatics<br><span>Universitas Multimedia Nusantara</span></dd></div>
+          <div><dt>Interests</dt><dd>AI, data science, machine learning</dd></div>
+          <div><dt>Location</dt><dd>Tangerang, Indonesia</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats">
+      <div><strong>0.894</strong><span>Kaggle AUC, RSNA knee MRI</span></div>
+      <div><strong>96%</strong><span>Accuracy, agentic early warning</span></div>
+      <div><strong>0.9065</strong><span>R², sales prediction</span></div>
+      <div><strong>5</strong><span>Projects on GitHub</span></div>
+    </section>
+
+    <!-- ================= PROJECTS (grid) ================= -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Click a card to see the full story: problem, approach and results.</p>
+      </div>
+
+      <div class="grid">
+        <button class="card c-blue" data-open="p-knee">
+          <div class="card-top"><span class="card-icon">01</span><span class="card-kind">Undergraduate Thesis</span></div>
+          <div class="card-body">
+            <h3>Knee MRI Abnormality Detection</h3>
+            <p>Detecting 12 knee abnormalities on MRI with only 58 expert labels, using LLM report labeling and a teacher–student scheme.</p>
+            <div class="card-metric"><strong>0.894</strong> Kaggle public AUC</div>
+            <ul class="chips"><li>PyTorch</li><li>DINOv2</li><li>Qwen2.5</li><li>vLLM</li></ul>
+          </div>
+          <span class="card-more">View details →</span>
+        </button>
+
+        <button class="card c-teal" data-open="p-ews">
+          <div class="card-top"><span class="card-icon">02</span><span class="card-kind">Research Report</span></div>
+          <div class="card-body">
+            <h3>Agentic AI Early Warning System</h3>
+            <p>An LLM agent that monitors patient vital signs with FHIR data and personal baselines to cut false alarms.</p>
+            <div class="card-metric"><strong>96%</strong> accuracy vs. physician</div>
+            <ul class="chips"><li>n8n</li><li>RAG</li><li>Llama 4</li><li>HL7 FHIR</li></ul>
+          </div>
+          <span class="card-more">View details →</span>
+        </button>
+
+        <button class="card c-violet" data-open="p-salesight">
+          <div class="card-top"><span class="card-icon">03</span><span class="card-kind">Android App</span></div>
+          <div class="card-body">
+            <h3>SaleSight</h3>
+            <p>Stock management app for small sellers with one-tap, ML-powered sales prediction.</p>
+            <div class="card-metric"><strong>End-to-end</strong> app development</div>
+            <ul class="chips"><li>Kotlin</li><li>MVVM</li><li>Firebase</li><li>Retrofit</li></ul>
+          </div>
+          <span class="card-more">View details →</span>
+        </button>
+
+        <button class="card c-amber" data-open="p-amazon">
+          <div class="card-top"><span class="card-icon">04</span><span class="card-kind">Machine Learning</span></div>
+          <div class="card-body">
+            <h3>Amazon Sales Prediction</h3>
+            <p>Comparing Random Forest and XGBoost for predicting sales of 32K Amazon products from their attributes.</p>
+            <div class="card-metric"><strong>0.9065</strong> test R² (XGBoost)</div>
+            <ul class="chips"><li>scikit-learn</li><li>XGBoost</li><li>pandas</li></ul>
+          </div>
+          <span class="card-more">View details →</span>
+        </button>
+
+        <button class="card c-slate" data-open="p-event">
+          <div class="card-top"><span class="card-icon">05</span><span class="card-kind">Web App</span></div>
+          <div class="card-body">
+            <h3>Event Management Platform</h3>
+            <p>Event registration web app with admin and participant roles, image uploads and CSV export.</p>
+            <div class="card-metric"><strong>Full-stack</strong> PHP &amp; MySQL</div>
+            <ul class="chips"><li>PHP</li><li>MySQL</li><li>PDO</li></ul>
+          </div>
+          <span class="card-more">View details →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="achievements" class="section">
+      <div class="section-head"><h2>Experience</h2></div>
+      <ul class="timeline">
+        <li>
+          <span class="when">Late 2026</span>
+          <div>
+            <h4>Undergraduate Thesis, Universitas Multimedia Nusantara</h4>
+            <p>Knee MRI abnormality detection with limited expert labels, using LLM report labeling, a teacher–student scheme and model ensembling on the RSNA Kaggle dataset.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Early 2026</span>
+          <div>
+            <h4>Research &amp; Technology Program (PRO-STEP), LPPM UMN</h4>
+            <p>Built and evaluated an agentic AI early warning system for vital-sign monitoring, validated against a physician's assessment.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <div class="section-head"><h2>Skills</h2></div>
+      <div class="skills">
+        <div>
+          <h4>Programming &amp; Query Languages</h4>
+          <ul class="chips"><li>Python</li><li>R</li><li>SQL (MySQL)</li><li>Kotlin</li><li>PHP</li></ul>
+        </div>
+        <div>
+          <h4>Data Processing &amp; Machine Learning</h4>
+          <ul class="chips"><li>Data cleaning</li><li>Feature engineering</li><li>pandas</li><li>scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>Model evaluation</li></ul>
+        </div>
+        <div>
+          <h4>AI &amp; LLMs</h4>
+          <ul class="chips"><li>CNNs (ResNet, EfficientNet)</li><li>Vision Transformer (DINOv2)</li><li>LLM prompting</li><li>RAG</li><li>n8n agent workflows</li><li>Hugging Face</li></ul>
+        </div>
+        <div>
+          <h4>Tools &amp; Platforms</h4>
+          <ul class="chips"><li>RStudio</li><li>Jupyter / Google Colab</li><li>Kaggle</li><li>Git &amp; GitHub</li><li>Firebase</li><li>MongoDB Atlas</li><li>Android Studio</li><li>VS Code</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact">
+      <h2>Let's get in touch</h2>
+      <p>Open to internships, projects and other opportunities. Feel free to reach out.</p>
+      <div class="hero-actions center">
+        <a href="mailto:kellenvaleriee@gmail.com" class="btn copy-email">kellenvaleriee@gmail.com <span class="copy-hint">Copy</span></a>
+        <a href="https://www.linkedin.com/in/kellen-valerie" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/kuromeyy" class="btn btn-ghost" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite">Email copied to clipboard ✓</div>
+
+  <footer>© <span id="year"></span> Kellen Valerie</footer>
+
+  <!-- ================= PROJECT DETAIL POPUPS ================= -->
+
+  <dialog id="p-knee" class="modal c-blue">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-head">
+      <span class="card-kind">Undergraduate Thesis · Kaggle RSNA</span>
+      <h3>Knee MRI Abnormality Detection with Limited Expert Labels</h3>
+      <p>LLM report labeling, teacher–student scheme and ensemble</p>
+    </div>
+    <div class="modal-body">
+      <div class="metrics">
+        <div><strong>0.894</strong><span>Kaggle public LB (AUC)</span></div>
+        <div><strong>0.879</strong><span>Kaggle private LB</span></div>
+        <div><strong>0.878</strong><span>AUC vs. expert labels</span></div>
+      </div>
+      <dl class="psr">
+        <dt>Problem</dt>
+        <dd>Only 58 of 4,407 knee MRI studies had radiologist labels for 12 abnormalities; the rest only had multilingual radiology reports.</dd>
+        <dt>Approach</dt>
+        <dd>Zero-shot weak labeling of the reports with Qwen2.5 (7B + 32B, served with vLLM and validated against the expert labels with a paired bootstrap). A 5-fold EfficientNet-B0 teacher then refined the labels to train 2.5D students with attention pooling (EfficientNet-B0, ResNet50, DINOv2), combined in a bootstrap-selected probability ensemble.</dd>
+        <dt>Result</dt>
+        <dd>Leaderboard score improved from 0.842 with a single model to 0.894 with the final 8-model ensemble. The LLM-derived labels alone reached AUC 0.847 against the expert labels.</dd>
+      </dl>
+      <ul class="chips"><li>PyTorch</li><li>Qwen2.5</li><li>vLLM</li><li>DINOv2</li><li>EfficientNet</li><li>DICOM</li><li>Kaggle 2×T4</li></ul>
+      <div class="modal-links">
+        <a href="https://github.com/kuromeyy/knee-mri-abnormality-detection" target="_blank" rel="noopener" class="btn btn-small">View on GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="p-ews" class="modal c-teal">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-head">
+      <span class="card-kind">Research Report · Research &amp; Technology Program, LPPM UMN</span>
+      <h3>Agentic AI Early Warning System for Vital-Sign Anomaly Detection with FHIR</h3>
+      <p>Personalized patient monitoring that reduces false alarms</p>
+    </div>
+    <div class="modal-body">
+      <div class="metrics">
+        <div><strong>96%</strong><span>Accuracy vs. physician assessment</span></div>
+        <div><strong>100%</strong><span>Sensitivity on high-risk cases</span></div>
+        <div><strong>0.98</strong><span>F1 on the high-risk class</span></div>
+      </div>
+      <dl class="psr">
+        <dt>Problem</dt>
+        <dd>Rule-based early warning systems use one-size-fits-all thresholds and inconsistent data formats. The result is alarm fatigue: chronic conditions trigger false alarms while real deterioration can be missed.</dd>
+        <dt>Approach</dt>
+        <dd>An event-driven agent workflow in n8n converts raw vital signs to HL7 FHIR JSON and stores them in MongoDB. A Llama 4 Scout agent (via Groq) reasons with RAG over clinical guidelines (MongoDB Atlas Vector Search with Gemini embeddings). A dynamic model adds tools that pull each patient's medical history and a lookback window of past vitals as a personal baseline.</dd>
+        <dt>Result</dt>
+        <dd>The static model reached 96% accuracy on 50 cases labeled by a physician and caught every stable and high-risk case. The dynamic model correctly treated patient-specific readings (such as a high heart rate in severe anemia) as stable, avoiding false alarms that threshold rules would raise.</dd>
+      </dl>
+      <ul class="chips"><li>n8n</li><li>Llama 4 Scout</li><li>Groq</li><li>RAG</li><li>MongoDB Atlas Vector Search</li><li>Gemini Embedding</li><li>HL7 FHIR</li><li>Python</li></ul>
+      <div class="modal-links">
+        <a href="https://github.com/kuromeyy/agentic-ai-ews-fhir" target="_blank" rel="noopener" class="btn btn-small">View on GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="p-salesight" class="modal c-violet">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-head">
+      <span class="card-kind">Android App · Team project, built end-to-end</span>
+      <h3>SaleSight: Inventory &amp; Sales Prediction App</h3>
+      <p>"See what's selling next": stock management with ML-powered sales forecasting</p>
+    </div>
+    <div class="modal-body">
+      <dl class="psr">
+        <dt>Problem</dt>
+        <dd>Small sellers track stock by hand and have no easy way to anticipate which products will sell.</dd>
+        <dt>Approach</dt>
+        <dd>A Kotlin Android app refactored to MVVM (ViewModel + Repository). Products, stock in/out history and user profiles live in Firebase Firestore. A Retrofit client calls a sales-prediction model deployed as a REST API on Hugging Face Spaces, using price, discount, stock and promo as features, inside a foreground service with notifications.</dd>
+        <dt>Features</dt>
+        <dd>Product management, stock-movement history with time and in/out filters, a statistics dashboard (best seller, lowest stock, average price), and account login/registration.</dd>
+        <dt>My role</dt>
+        <dd>In a team of four, I wrote all of the app code in the final version: UI, authentication, Firebase integration, ML prediction and the MVVM refactor.</dd>
+      </dl>
+      <ul class="chips"><li>Kotlin</li><li>Android</li><li>MVVM</li><li>Firebase Firestore</li><li>Retrofit</li><li>Hugging Face Spaces</li></ul>
+      <div class="modal-links">
+        <a href="https://github.com/kuromeyy/salesight" target="_blank" rel="noopener" class="btn btn-small">View on GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="p-amazon" class="modal c-amber">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-head">
+      <span class="card-kind">Machine Learning · Regression on tabular data</span>
+      <h3>Amazon Product Sales Prediction: Random Forest vs. XGBoost</h3>
+      <p>Predicting monthly sales from product attributes instead of historical time series</p>
+    </div>
+    <div class="modal-body">
+      <div class="metrics">
+        <div><strong>0.9065</strong><span>Test R² (XGBoost)</span></div>
+        <div><strong>968</strong><span>Test RMSE (vs. 978 for RF)</span></div>
+        <div><strong>32K</strong><span>Amazon products</span></div>
+      </div>
+      <dl class="psr">
+        <dt>Problem</dt>
+        <dd>Sales depend on non-linear interactions between price, discount, rating and reviews, which linear forecasting models miss.</dd>
+        <dt>Approach</dt>
+        <dd>Cleaned a raw, messy Kaggle scrape (prices, ratings, "bought in last month" text). Engineered price gap, discount %, review-weighted rating and log features; winsorized price outliers, log-transformed the target and trimmed it at the 99th percentile. Tuned both models with GridSearchCV and 5-fold CV on a target-stratified split.</dd>
+        <dt>Result</dt>
+        <dd>XGBoost generalized better, with a smaller train–test gap than Random Forest, which overfit. Review count and product quality were the strongest drivers of sales.</dd>
+      </dl>
+      <ul class="chips"><li>Python</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>GridSearchCV</li><li>Google Colab</li></ul>
+      <div class="modal-links">
+        <a href="https://github.com/kuromeyy/amazon-sales-prediction" target="_blank" rel="noopener" class="btn btn-small">View on GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="p-event" class="modal c-slate">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <div class="modal-head">
+      <span class="card-kind">Web App · Web Programming course</span>
+      <h3>Event Management Platform</h3>
+      <p>Event registration with separate admin and participant experiences</p>
+    </div>
+    <div class="modal-body">
+      <dl class="psr">
+        <dt>Features</dt>
+        <dd>Admins create, edit and delete events with banner images, manage users, view registrations and export registrants to CSV. Participants browse events, register, cancel registrations and manage their profile.</dd>
+        <dt>Built with</dt>
+        <dd>Native PHP with MySQL through PDO prepared statements, hashed passwords (<code>password_hash</code>) and session-based role access.</dd>
+      </dl>
+      <ul class="chips"><li>PHP</li><li>MySQL</li><li>PDO</li><li>HTML/CSS</li></ul>
+      <div class="modal-links">
+        <a href="https://github.com/kuromeyy/event_management_webprog" target="_blank" rel="noopener" class="btn btn-small">View on GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Open a project popup when its card is clicked
+    document.querySelectorAll('[data-open]').forEach(card => {
+      card.addEventListener('click', () => {
+        document.getElementById(card.dataset.open).showModal();
+      });
+    });
+
+    document.querySelectorAll('dialog.modal').forEach(dialog => {
+      // Close button
+      dialog.querySelector('.modal-close').addEventListener('click', () => dialog.close());
+      // Click on the dark backdrop closes the popup
+      dialog.addEventListener('click', e => {
+        const r = dialog.getBoundingClientRect();
+        const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+        if (!inside) dialog.close();
+      });
+    });
+    // Clicking the email copies it to the clipboard (mailto often does nothing without a mail app)
+    const EMAIL = 'kellenvaleriee@gmail.com';
+    const toast = document.querySelector('.toast');
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      return Promise.resolve();
+    }
+    document.querySelectorAll('.copy-email').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        copyText(EMAIL).then(() => {
+          toast.classList.add('show');
+          clearTimeout(toast._t);
+          toast._t = setTimeout(() => toast.classList.remove('show'), 2200);
+        });
+      });
+    });
+    // Hide the "Download CV" buttons until cv.pdf has been added to the site
+    fetch('cv.pdf', { method: 'HEAD' })
+      .then(r => { if (!r.ok) throw 0; })
+      .catch(() => document.querySelectorAll('.cv-link').forEach(a => a.style.display = 'none'));
+  </script>
+</body>
+</html>
